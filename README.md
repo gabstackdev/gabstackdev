@@ -83,8 +83,8 @@ I enjoy building real-world projects, learning new technologies, and continuousl
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?gabstackdev&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?gabstackdev&layout=compact&theme=tokyonight" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gabstackdev&show_icons=true&theme=tokyonight&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabstackdev&layout=compact&theme=tokyonight" />
 </p>
 
 ---
@@ -98,4 +98,3 @@ I'm constantly learning, building real-world projects, and growing as a software
 ⭐ Explore my repositories and follow my journey.
 
 🤝 Open to learning, collaboration, and new opportunities.
-

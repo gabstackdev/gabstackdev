@@ -1,29 +1,17 @@
-# Hi 👋, I'm Gabriel Amorim
+# 🚀 Gabriel Amorim
 
-🚀 **Software Engineering Student | Junior Full Stack Developer**
+**`Desenvolvedor FullStack`**
 
-I'm **25 years old** and a **Junior Full Stack Developer** starting my career in software development.
+Tenho 25 anos e sou um desenvolvedor Full Stack júnior começando minha carreira em desenvolvimento de software.
 
-I'm currently studying **Software Engineering** and developing my skills in **JavaScript, React, Node.js, REST APIs, Git and GitHub**.
+Atualmente estou estudando Engenharia de Software e desenvolvendo minhas habilidades em JavaScript, React, Node.js, APIs REST, Git e GitHub.
 
-I enjoy building real-world projects, learning new technologies, and continuously growing as a software developer.
+Gosto de construir projetos reais, aprender novas tecnologias e crescer continuamente como desenvolvedor de software.
 
----
-
-## 🧠 What I do
-
-- 💻 Full Stack Web Development
-- ⚡ Responsive & Modern Web Applications
-- 🧩 Clean Code & Good Practices
-- 🔗 REST APIs & Integrations
-- ⚙️ JavaScript, React & Node.js
-- 🗄️ Databases & Backend Development
-- 🛠️ Git & GitHub
-- 📚 Continuous Learning & Software Development
 
 ---
 
-## 🛠️ Tech Stack
+### 🤖 Linguagens e Tecnologias
 
 <img 
     align="left" 
@@ -61,12 +49,13 @@ I enjoy building real-world projects, learning new technologies, and continuousl
 
 <img 
     align="left" 
-    alt="Git" 
-    title="Git"
+    alt="Node.js" 
+    title="Node.js"
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" 
-    />
+     />
+
 
 <img 
     align="left" 
@@ -77,24 +66,28 @@ I enjoy building real-world projects, learning new technologies, and continuousl
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
 />
 
+
 <br/>
 <br/>
-
-## 📊 GitHub Stats
-
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gabstackdev&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabstackdev&layout=compact&theme=tokyonight" />
-</p>
 
 ---
 
-## 🚀 Keep Building
+### 📊 Estatísticas
 
-"Learn. Build. Improve."
+<p>
+  <img 
+    align="left" 
+    alt="GitHub Stats" 
+    height="200" 
+    style="padding-right: 10px;" 
+    src="https://github-readme-stats.vercel.app/api?username=gabstackdev&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+  />
 
-I'm constantly learning, building real-world projects, and growing as a software developer.
+<img 
+      align="left" 
+      alt="GitHub Stats" 
+      height="200" 
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabstackdev&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
+  />
 
-⭐ Explore my repositories and follow my journey.
-
-🤝 Open to learning, collaboration, and new opportunities.
+</p>

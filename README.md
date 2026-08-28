@@ -1,10 +1,11 @@
-# 🚀 Gabriel Amorim
+#  Gabriel Amorim 👨🏻‍💻
 
 **`Desenvolvedor FullStack`**
 
-Tenho 25 anos e sou um desenvolvedor Full Stack júnior começando minha carreira em desenvolvimento de software.
-Atualmente estou estudando Engenharia de Software e desenvolvendo minhas habilidades em JavaScript, React, Node.js, APIs REST, Git e GitHub.
-Gosto de construir projetos reais, aprender novas tecnologias e crescer continuamente como desenvolvedor de software.
+Sou **Gabriel**, tenho 25 anos e estou construindo minha carreira como **Desenvolvedor Full Stack**.
+Atualmente curso **Engenharia de Software** e venho desenvolvendo projetos práticos utilizando **JavaScript, React, Node.js, APIs REST, Git e GitHub**. Tenho interesse em **desenvolvimento web, tecnologia e criação de soluções digitais**, buscando transformar ideias em projetos funcionais e bem estruturados.
+Meu objetivo é **evoluir continuamente como desenvolvedor**, adquirir cada vez mais experiência prática e contribuir para projetos que gerem valor através da tecnologia.
+
 
 
 ---
